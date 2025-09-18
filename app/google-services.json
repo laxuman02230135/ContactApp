@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "944160417872",
+    "firebase_url": "https://mycontacts-9d2d0-default-rtdb.asia-southeast1.firebasedatabase.app/",
+    "project_id": "mycontacts-9d2d0",
+    "storage_bucket": "mycontacts-9d2d0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:944160417872:android:f2b207e256d204d6894955",
+        "android_client_info": {
+          "package_name": "com.example.mycontacts"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBJNNJKNfKdq8HTwFfFBNycv0wg6cES4ak"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
